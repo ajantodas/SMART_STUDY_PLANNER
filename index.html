@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Smart Study Planner</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📚 Smart Study Planner</h1>
+
+<button onclick="darkMode()">Toggle Dark Mode</button>
+
+</header>
+
+<div class="container">
+
+<h2>Create Schedule</h2>
+
+<input type="text" id="subject" placeholder="Subject">
+
+<input type="number" id="daily_hours" placeholder="Daily Study Hours">
+
+<input type="date" id="examdate">
+
+<br>
+
+<button onclick="generate()">Generate Schedule</button>
+<button onclick="save()">Save</button>
+<button onclick="load()">Load</button>
+
+</div>
+
+<div class="container">
+
+<h2>Study Schedule</h2>
+
+<div id="result"></div>
+
+</div>
+
+<div class="container">
+
+<h2>Update Study Progress</h2>
+
+<input type="number" id="studied_hours" placeholder="Hours Studied">
+
+<button onclick="updateProgress()">Update Progress</button>
+
+</div>
+
+<div class="container">
+
+<h2>Study Progress Chart</h2>
+
+<canvas id="chart"></canvas>
+
+<p id="completed_text"></p>
+<p id="remaining_text"></p>
+<p id="total_text"></p>
+
+</div>
+
+<div class="container">
+
+<h2>Pomodoro Timer</h2>
+
+<h1 id="time">25:00</h1>
+
+<button onclick="startTimer()">Start</button>
+<button onclick="resetTimer()">Reset</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
